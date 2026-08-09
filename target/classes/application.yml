@@ -1,27 +1,28 @@
 spring:
   application:
     name: smartbudget-voice1-api
+
   datasource:
     url: jdbc:sqlite:database/smartbudget.db
     driver-class-name: org.sqlite.JDBC
+
   jpa:
     database-platform: org.hibernate.community.dialect.SQLiteDialect
     hibernate:
       ddl-auto: update
     open-in-view: false
+
   servlet:
     multipart:
       max-file-size: 25MB
       max-request-size: 25MB
+
   ai:
     openai:
       api-key: ${OPENAI_API_KEY:}
-      chat:
-        options:
-          model: gpt-4o-mini
-    model:
-      audio:
-        transcription: ${SPRING_AI_TRANSCRIPTION_MODEL:none}
+    chat:
+      options:
+        model: gpt-4o-mini
 
 server:
   port: 8080
@@ -34,5 +35,6 @@ app:
   jwt:
     secret: ${JWT_SECRET:VGhpcy1pcy1hLWxvY2FsLWRldmVsb3BtZW50LXNlY3JldC1rZXktMzItYnl0ZXMtbG9uZw==}
     expiration-ms: 86400000
-  ai:
-    enabled: ${AI_ENABLED:false}
+
+ai:
+  enabled: ${AI_ENABLED:false}
