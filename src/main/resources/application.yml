@@ -32,7 +32,7 @@ springdoc:
 
 app:
   jwt:
-    secret: ${JWT_SECRET:VGhpcy1pcy1hLWxvY2FsLWRldmVsb3BtZW50LXNlY3JldC1rZXktMzItYnl0ZXMtbG9uZw==}
+    secret: ${JWT_SECRET:}
     expiration-ms: 86400000
   ai:
     enabled: ${AI_ENABLED:false}
