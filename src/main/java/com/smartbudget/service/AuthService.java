@@ -3,7 +3,7 @@ import com.smartbudget.dto.AuthDtos.*;
 import com.smartbudget.entity.User;
 import com.smartbudget.enums.Role;
 import com.smartbudget.repository.UserRepository;
-import com.smartbudget.security.JwtService;
+import com.smartbudget.security.jwt.JwtService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;

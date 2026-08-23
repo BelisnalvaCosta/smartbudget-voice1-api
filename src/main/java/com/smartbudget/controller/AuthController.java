@@ -11,11 +11,13 @@ import org.springframework.web.bind.annotation.*;
 public class AuthController {
  private final AuthService service;
  @PostMapping("/register")
- public AuthResponse register(@Valid @RequestBody RegisterRequest r){
+ public AuthResponse register(
+         @Valid @RequestBody RegisterRequest r){
   return service.register(r);
  }
  @PostMapping("/login")
- public AuthResponse login(@Valid @RequestBody LoginRequest r){
+ public AuthResponse login(
+         @Valid @RequestBody LoginRequest r){
   return service.login(r);
  }
 }

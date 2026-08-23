@@ -7,6 +7,7 @@ com\smartbudget\repository\TransactionRepository.class
 com\smartbudget\mapper\TransactionMapper.class
 com\smartbudget\dto\AuthDtos$AuthResponse.class
 com\smartbudget\dto\TransactionDtos$TransactionResponse.class
+com\smartbudget\security\jwt\JwtService.class
 com\smartbudget\controller\HealthController.class
 com\smartbudget\dto\TransactionDtos.class
 com\smartbudget\config\OpenApiConfig.class
@@ -41,11 +42,12 @@ com\smartbudget\dto\BudgetDtos$BudgetResponse.class
 com\smartbudget\service\AuthService.class
 com\smartbudget\service\CategoryService.class
 com\smartbudget\controller\TransactionController.class
-com\smartbudget\security\JwtAuthenticationFilter.class
+com\smartbudget\SmartbudgetApplication.class
 com\smartbudget\speech\SpeechService.class
 com\smartbudget\service\TransactionService.class
 com\smartbudget\dto\AuthDtos$RegisterRequest.class
 com\smartbudget\dto\TransactionDtos$CreateTransactionRequest.class
+com\smartbudget\security\jwt\JwtAuthenticationFilter.class
 com\smartbudget\dto\BudgetDtos$CreateBudgetRequest.class
 com\smartbudget\ai\AIService.class
 com\smartbudget\entity\Budget.class
@@ -55,10 +57,8 @@ com\smartbudget\controller\BudgetController.class
 com\smartbudget\security\UserDetailsServiceImpl.class
 com\smartbudget\entity\Category.class
 com\smartbudget\dto\AuthDtos$LoginRequest.class
-com\smartbudget\SmartBudgetApplication.class
 com\smartbudget\entity\Transaction.class
 com\smartbudget\mapper\CategoryMapper.class
 com\smartbudget\service\BudgetService.class
 com\smartbudget\dto\AIDtos$VoiceResponse.class
 com\smartbudget\entity\MonthlySummary.class
-com\smartbudget\security\JwtService.class

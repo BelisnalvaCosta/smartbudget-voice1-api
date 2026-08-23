@@ -33,12 +33,12 @@ C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\c
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\repository\CategoryRepository.java
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\repository\TransactionRepository.java
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\repository\UserRepository.java
-C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\security\JwtAuthenticationFilter.java
-C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\security\JwtService.java
+C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\security\jwt\JwtAuthenticationFilter.java
+C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\security\jwt\JwtService.java
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\security\UserDetailsServiceImpl.java
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\service\AuthService.java
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\service\BudgetService.java
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\service\CategoryService.java
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\service\TransactionService.java
-C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\SmartBudgetApplication.java
+C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\SmartbudgetApplication.java
 C:\Users\TI\Proj_SantanderIA_Java\smartbudget-voice1-api\backend\src\main\java\com\smartbudget\speech\SpeechService.java

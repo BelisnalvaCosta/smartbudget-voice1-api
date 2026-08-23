@@ -7,10 +7,9 @@ spring:
     driver-class-name: org.sqlite.JDBC
 
   jpa:
-    database-platform: org.hibernate.community.dialect.SQLiteDialect
     hibernate:
       ddl-auto: update
-    open-in-view: false
+    show-sql: true
 
   servlet:
     multipart:
@@ -18,11 +17,15 @@ spring:
       max-request-size: 25MB
 
   ai:
+    model:
+      audio:
+        speech: none
+        transcription: none
     openai:
-      api-key: ${OPENAI_API_KEY:}
-    chat:
-      options:
-        model: gpt-4o-mini
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o-mini
 
 server:
   port: 8080
@@ -33,8 +36,8 @@ springdoc:
 
 app:
   jwt:
-    secret: ${JWT_SECRET:}
+    secret: ${JWT_SECRET:VGhpcy1pcy1hLWxvY2FsLWRldmVsb3BtZW50LXNlY3JldC1rZXktMzItYnl0ZXMtbG9uZw==}
     expiration-ms: 86400000
 
 ai:
-  enabled: ${AI_ENABLED:false}
+  enabled: false

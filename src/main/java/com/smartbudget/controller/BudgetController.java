@@ -14,12 +14,15 @@ public class BudgetController {
  private final BudgetService service;
 
  @PostMapping
- public BudgetResponse create(@AuthenticationPrincipal User u,@Valid @RequestBody CreateBudgetRequest r){
+ public BudgetResponse create(
+         @AuthenticationPrincipal User u,
+         @Valid @RequestBody CreateBudgetRequest r){
   return service.create(u.getId(),r);
  }
 
  @GetMapping
- public List<BudgetResponse> all(@AuthenticationPrincipal User u){
+ public List<BudgetResponse> all(
+         @AuthenticationPrincipal User u){
   return service.all(u.getId());
  }
 }

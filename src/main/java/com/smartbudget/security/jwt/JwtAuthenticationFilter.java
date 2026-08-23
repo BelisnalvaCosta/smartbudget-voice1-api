@@ -1,5 +1,6 @@
-package com.smartbudget.security;
+package com.smartbudget.security.jwt;
 
+import com.smartbudget.security.UserDetailsServiceImpl;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
@@ -16,15 +17,25 @@ import java.io.IOException;
 @Component
 public class JwtAuthenticationFilter extends OncePerRequestFilter {
 
- private final JwtService jwtService;
+ private final com.smartbudget.security.jwt.JwtService jwtService;
  private final UserDetailsServiceImpl userDetailsService;
 
  public JwtAuthenticationFilter(
-         JwtService jwtService,
+         com.smartbudget.security.jwt.JwtService jwtService,
          UserDetailsServiceImpl userDetailsService) {
 
   this.jwtService = jwtService;
   this.userDetailsService = userDetailsService;
+ }
+
+ @Override
+ protected boolean shouldNotFilter(HttpServletRequest request) {
+
+  String path = request.getServletPath();
+
+  return path.startsWith("/swagger-ui")
+          || path.startsWith("/v3/api-docs")
+          || path.startsWith("/api/auth");
  }
 
  @Override
@@ -37,7 +48,6 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
   String authorizationHeader =
           request.getHeader("Authorization");
 
-  // Não existe token: simplesmente continua a requisição.
   if (authorizationHeader == null ||
           !authorizationHeader.startsWith("Bearer ")) {
 
@@ -74,7 +84,6 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
    }
 
   } catch (Exception e) {
-
    SecurityContextHolder.clearContext();
   }
 

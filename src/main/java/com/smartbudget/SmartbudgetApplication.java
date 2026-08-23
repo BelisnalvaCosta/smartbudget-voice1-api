@@ -2,8 +2,8 @@ package com.smartbudget;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
-public class SmartBudgetApplication {
+public class SmartbudgetApplication {
     public static void main(String[] args) {
-        SpringApplication.run(SmartBudgetApplication.class, args);
+        SpringApplication.run(SmartbudgetApplication.class, args);
     }
 }
