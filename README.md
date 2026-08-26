@@ -1,6 +1,6 @@
 # SmartBudget Voice1 API
 
-Backend funcional de estudo com Java 21, Spring Boot 3.5, Spring AI 1.1.8, SQLite, JWT, Swagger, MapStruct, Lombok, JUnit 5 e Mockito.
+Backend funcional de estudo com Java 23, Spring Boot 3.5x, Spring AI 1.1.8, SQLite, JWT, Swagger, MapStruct, Lombok, JUnit 5 e Mockito.
 
 ## Rodar
 ```bash
